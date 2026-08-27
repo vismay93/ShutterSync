@@ -1,0 +1,8 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+pydantic==2.11.7
+Pillow==11.3.0
+pillow-heif==1.1.1
+rawpy==0.25.1
+ExifRead==3.0.0
+python-multipart==0.0.20
